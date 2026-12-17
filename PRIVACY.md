@@ -6,7 +6,8 @@ your phone talks only to your own laptop, directly, over your Wi-Fi or your phon
 ## What goes over the network
 
 - **Between your phone and your laptop**: your touchpad moves, typing, clipboard, files, the
-  screen picture and commands. This stays on your local network and is encrypted. Your laptop
+  screen picture, the laptop's open apps, what's playing, its performance and battery readings, and
+  commands. This stays on your local network and is encrypted. Your laptop
   accepts only phones you paired by scanning its QR code, and only on Wi-Fi networks you chose.
 - **To YouTube**: when you search YouTube from the phone, the laptop sends that search to YouTube,
   just as a browser would.

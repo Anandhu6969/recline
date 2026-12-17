@@ -2,14 +2,14 @@
 
 Control your Windows laptop from your Android phone, from across the room.
 
-Play and pause, change the volume, search YouTube, open apps, move the pointer, type, copy
+Play and pause, change the volume, search YouTube, open and close apps, move the pointer, type, copy
 between phone and laptop, send files both ways, view the laptop's screen, and sleep, restart or
 shut down the laptop. Everything stays between your phone and your laptop: no account, no cloud,
 no ads, no tracking.
 
 <p>
-  <img src="screenshots/home.png" width="250" alt="Home: what's playing, playback controls, volume and recent apps">
-  <img src="screenshots/apps.png" width="250" alt="Apps: favourites and every app on the laptop">
+  <img src="screenshots/home.png" width="250" alt="Home: what's playing, the laptop's performance, volume, open apps and favourites">
+  <img src="screenshots/apps.png" width="250" alt="Apps: favourites, open apps and every app on the laptop">
   <img src="screenshots/touchpad.png" width="250" alt="Touchpad with shortcut keys">
 </p>
 
@@ -52,10 +52,12 @@ networks, and the phone finds it automatically.
 
 ## Using Recline
 
-- **Home**: what's playing, play/pause, skip, volume (the phone's volume buttons work too) and
-  your recent apps.
-- **Apps**: your favourite apps, VS Code projects and every app in the Start menu. Press and hold
-  an app to add it to your favourites or remove it.
+- **Home**: what's playing, play/pause, skip, volume (the phone's volume buttons work too), how
+  busy the laptop is, your open apps and your favourites. Tap an open app to show it on the
+  laptop, or swipe it up to close it.
+- **Apps**: your favourites, the apps open now, VS Code projects and every app in the Start menu.
+  Tap the star next to an app to add it to your favourites or remove it. Tap the X next to an open
+  app to close it; if it asks about unsaved work, the phone tells you.
 - **Touchpad**: move with one finger, tap to click, scroll with two fingers. The keyboard button
   types on the laptop as you type on the phone.
 - **Files**: open, download and upload files in the folders you chose.
@@ -71,8 +73,9 @@ top of the phone app to switch between them.
 ## Games and anti-cheat
 
 Some games use anti-cheat that may treat remote input as cheating. While one of these games is
-running, Recline switches off the touchpad, typing and screen view on its own, and switches them
-back on when you close the game. Volume, media, apps, files and power keep working.
+running, Recline switches off the touchpad, typing, screen view, and switching and closing windows
+on its own, and switches them back on when you close the game. Volume, media, opening apps, files
+and power keep working.
 
 Out of the box this covers VALORANT, Fortnite, Apex Legends and Counter-Strike 2. To add another
 game, start it, then open Recline's Settings on the laptop, choose **Game Mode** and
@@ -94,7 +97,7 @@ don't work together: update the one it names.
 | The phone stays on "Looking for laptop" | Check that the laptop is on one of the Wi-Fi networks you chose (laptop: Recline, Wi-Fi networks). If it still isn't found, enter the laptop's address in the phone's Settings, under **Connection**. Click the "R" icon near the laptop's clock: its menu shows the address in brackets, like `(192.168.1.20)`. |
 | Setup says Windows is hiding the Wi-Fi name | Windows needs location access to tell Recline the network's name: Windows Settings, Privacy & security, Location, turn on **Let desktop apps access your location**. |
 | "Not accepted" on the phone | The laptop was reset or paired again. Tap **Pair again** and scan the new code (laptop: click the "R" icon near the clock, then **Pair phone**). |
-| The touchpad does nothing in one window | That window runs as administrator, and Windows doesn't let normal apps control it. The same goes for "Do you want to allow changes" prompts. |
+| The touchpad does nothing in one window | That window runs as administrator, and Windows doesn't let normal apps control it. The same goes for "Do you want to allow changes" prompts, and for closing such a window from the phone. |
 | Wake doesn't wake the laptop | Wake works only from sleep (not from shut down or hibernate) and only on laptops whose Wi-Fi stays on during sleep. Use **Test wake** in the phone's Settings to check. Some laptops switch Wi-Fi off during sleep on battery: try on the charger. |
 | "Still locked. Wrong PIN?" | Windows didn't accept the PIN. Windows counts these tries like any wrong PIN. |
 | Something else | In the phone's Settings, tap **Export logs** and attach the file to a [new issue](https://github.com/Anandhu6969/recline/issues). The logs never contain what you typed, your clipboard, file names, window titles or your PIN. |

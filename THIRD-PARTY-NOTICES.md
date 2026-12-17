@@ -9,5 +9,5 @@ texts ship with Recline:
 - **Phone**: Recline's Settings, **About**, **Open-source licenses**. It lists Flutter and every package the
   app uses.
 
-Both use the Barlow and Barlow Condensed fonts by The Barlow Project Authors, under the SIL
+Both use the Geist font by The Geist Project Authors, under the SIL
 Open Font License 1.1.
