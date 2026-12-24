@@ -61,7 +61,8 @@ networks, and the phone finds it automatically.
 - **Touchpad**: move with one finger, tap to click, scroll with two fingers. The keyboard button
   types on the laptop as you type on the phone.
 - **Files**: open, download and upload files in the folders you chose.
-- **Screen**: see the laptop's main screen and control it with taps.
+- **Screen**: see the laptop's main screen and control it with taps on the picture, or with the
+  touchpad under it. Turn the phone sideways for a bigger picture.
 - **Power**: hold to sleep, restart or shut down.
 
 **More than one laptop?** Install Recline on each and scan each code. Tap the laptop's name at the
