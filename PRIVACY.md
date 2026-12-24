@@ -17,7 +17,8 @@ your phone talks only to your own laptop, directly, over your Wi-Fi or your phon
 
 ## What is stored, and where
 
-- **On the laptop**, in `%LOCALAPPDATA%\Recline`: your Recline settings, the pairing key and logs.
+- **On the laptop**, in `%LOCALAPPDATA%\Recline`: your Recline settings, the pairing key, logs
+  and the local network addresses of the last three phones that connected (so it can find them again).
   The logs record what Recline did (for example "volume set", "phone connected"), never what you
   typed, your clipboard, file names, window or media titles, or your PIN.
 - **On the phone**: the laptops you paired with, their pairing keys and your app settings.
